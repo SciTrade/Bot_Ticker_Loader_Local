@@ -1,0 +1,6 @@
+txt
+yfinance==0.2.18
+schedule==1.2.0
+sqlite3
+pandas
+requests

@@ -159594,3 +159594,57 @@
 2026-12-08 17:00:26,427 - INFO - ============================================================
 2026-12-08 17:00:26,427 - INFO - Processo de carregamento concluído com sucesso
 2026-12-08 17:00:26,427 - INFO - ==================================================
+2026-12-08 17:30:26,441 - INFO - ==================================================
+2026-12-08 17:30:26,452 - INFO - Iniciando execução do processo de carregamento de tickers
+2026-12-08 17:30:26,453 - INFO - ============================================================
+2026-12-08 17:30:26,454 - INFO - STARTING COMPLETE YFINANCE DATA LOADING PROCESS
+2026-12-08 17:30:26,454 - INFO - ============================================================
+2026-12-08 17:30:26,454 - INFO - STEP 1: Loading tickers from database
+2026-12-08 17:30:26,462 - INFO - Connected to database: sqtitulos.db
+2026-12-08 17:30:26,514 - INFO - Successfully loaded 9 tickers for update
+2026-12-08 17:30:26,515 - INFO - STEP 2: Fetching price data from yfinance
+2026-12-08 17:30:26,515 - INFO - Starting price data fetch for 9 tickers
+2026-12-08 17:30:27,064 - INFO - Price data obtained for GGAL (ID: 1) - 445 records
+2026-12-08 17:30:27,307 - INFO - Price data obtained for BTC-USD (ID: 2) - 92 records
+2026-12-08 17:30:27,742 - INFO - Price data obtained for BTC-USD (ID: 3) - 2185 records
+2026-12-08 17:30:27,987 - INFO - Price data obtained for GOLD (ID: 6) - 65 records
+2026-12-08 17:30:28,214 - INFO - Price data obtained for ^SPX (ID: 7) - 65 records
+2026-12-08 17:30:28,448 - INFO - Price data obtained for DX-Y.NYB	 (ID: 8) - 65 records
+2026-12-08 17:30:28,680 - INFO - Price data obtained for ^TNX (ID: 9) - 65 records
+2026-12-08 17:30:28,916 - INFO - Price data obtained for BRL=X (ID: 10) - 66 records
+2026-12-08 17:30:29,337 - INFO - Price data obtained for BRL=X (ID: 12) - 1146 records
+2026-12-08 17:30:29,338 - INFO - Price DataFrame created with 4194 records from 9 tickers
+2026-12-08 17:30:29,338 - INFO - STEP 3: Fetching dividend data from yfinance
+2026-12-08 17:30:29,338 - INFO - Starting dividend data fetch for 9 tickers
+2026-12-08 17:30:30,107 - INFO - Dividend data obtained for GGAL (ID: 1) - 1 records
+2026-12-08 17:30:30,818 - INFO - No dividend data available for BTC-USD (ID: 2)
+2026-12-08 17:30:30,910 - INFO - No dividend data available for BTC-USD (ID: 3)
+2026-12-08 17:30:31,333 - INFO - Dividend data obtained for GOLD (ID: 6) - 2 records
+2026-12-08 17:30:32,315 - INFO - No dividend data available for ^SPX (ID: 7)
+2026-12-08 17:30:32,947 - INFO - No dividend data available for DX-Y.NYB	 (ID: 8)
+2026-12-08 17:30:33,641 - INFO - No dividend data available for ^TNX (ID: 9)
+2026-12-08 17:30:34,363 - INFO - No dividend data available for BRL=X (ID: 10)
+2026-12-08 17:30:35,058 - INFO - No dividend data available for BRL=X (ID: 12)
+2026-12-08 17:30:35,059 - INFO - Dividend DataFrame created with 3 records from 2 tickers
+2026-12-08 17:30:35,059 - INFO - STEP 4: Importing data to database
+2026-12-08 17:30:35,059 - INFO - STEP 4a: Importing price data to tbtitulosprezos
+2026-12-08 17:30:35,059 - INFO - Starting ticker prices import process
+2026-12-08 17:30:36,315 - INFO - Price records - Original: 4194, Existing: 4193, New: 1
+2026-12-08 17:30:36,321 - INFO - Success: 1 new price records inserted
+2026-12-08 17:30:36,321 - INFO - STEP 4b: Importing dividend data to tb_cashflow
+2026-12-08 17:30:36,322 - INFO - Starting dividend cashflow import process
+2026-12-08 17:30:36,323 - INFO - No existing duplicates found in tb_cashflow table
+2026-12-08 17:30:36,328 - INFO - Cashflow records - Original: 3, Existing: 3, New: 0
+2026-12-08 17:30:36,328 - INFO - No new cashflow records to insert
+2026-12-08 17:30:36,328 - INFO - STEP 5: Process summary
+2026-12-08 17:30:36,328 - INFO - Tickers processed: 9
+2026-12-08 17:30:36,329 - INFO - Price records fetched: 4194
+2026-12-08 17:30:36,329 - INFO - Dividend records fetched: 3
+2026-12-08 17:30:36,329 - INFO - Price records imported to DB: 1
+2026-12-08 17:30:36,329 - INFO - Dividend records imported to DB: 0
+2026-12-08 17:30:36,329 - INFO - Process status: Success - Both price and dividend data fetched
+2026-12-08 17:30:36,329 - INFO - ============================================================
+2026-12-08 17:30:36,329 - INFO - YFINANCE DATA LOADING PROCESS COMPLETED
+2026-12-08 17:30:36,329 - INFO - ============================================================
+2026-12-08 17:30:36,329 - INFO - Processo de carregamento concluído com sucesso
+2026-12-08 17:30:36,329 - INFO - ==================================================
